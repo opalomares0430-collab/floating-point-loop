@@ -1,0 +1,29 @@
+START
+SET count = 0
+SET maxValue = 5
+SET total = 0
+SET max = smallest possible number
+SET min = largest possible number
+
+WHILE count < maxValues
+            PROMPT user to enter a floating-point value
+            READ value
+
+            Total = total + value
+        
+            If value > max
+                   Min = value
+            END if
+            Count = count + 1
+END WHILE
+
+SET average = total /maxValues
+SET interest = total * 0.20
+
+DISPLAY total
+DISPLAY average
+DISPLAY maximum value
+DISPLAY minimum value
+DISPLAY interest on total at 20%
+
+END
