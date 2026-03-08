@@ -1,0 +1,48 @@
+public class FloatingPointNumbers {
+    
+	public static void main(spring[] args) {
+		
+		Scanner scanner = new Scanner();
+		
+		int count = 0;
+		final int MAX_VALUES = 5;
+		
+		double number;
+		double total = 0.0;
+		double max = Double.MIN_VALUE;
+		double min = Double.MAX_VALUE;
+		
+		// While loop to read five floating-point numbers
+		while (count < MAX_VALUES) {
+			System.out.print("Enter floating-point values #" + (count +1) + ": ");
+			number = scanner.nextDouble();
+			
+			total += number;
+			
+			if (number >max) {
+				max = number;
+			}
+		    
+			if (number < min) {
+				min = number;
+			}
+			
+			count++; // prevents endless loop
+			
+		}
+		
+		double average = total / MAX_VALUES;
+		double interest = total * 0.20;
+		
+		// Output results
+		System.out.println("\nResults:");
+		System.out.println("Total: " + total);
+		System.out.println("Average: " + average);
+		System.out.println("Maximum: " + max);
+		System.out.println("Minimum: " + min);
+		System.out.println("Interest on total at 20%: " + interest);
+		
+		scanner.close();
+		
+	}
+}	
