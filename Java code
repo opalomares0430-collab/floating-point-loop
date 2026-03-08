@@ -1,7 +1,9 @@
+package module4.FloatingPointNumbers;
+
 public class FloatingPointNumbers {
-    
-	public static void main(spring[] args) {
-		
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
 		Scanner scanner = new Scanner();
 		
 		int count = 0;
@@ -44,5 +46,8 @@ public class FloatingPointNumbers {
 		
 		scanner.close();
 		
+
 	}
-}	
+
+}
+
